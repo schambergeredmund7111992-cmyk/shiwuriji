@@ -2,7 +2,7 @@
 
 ## 当前校园示例与背景
 
-当前展示的五条校园记录使用项目作者提供的照片：`dist/assets/campus/candy.jpg`（11 月 22 日科学知识文化节“圣诞树”棉花糖，25 元）、`robots.jpg`（11 月 21 日校史馆机器人）、`cake.jpg`（11 月 20 日十周年蛋糕）、`lunch.png`（11 月 19 日湖滨食堂二楼用餐）、`student.jpg`（11 月 18 日学生代表活动）。对应白边贴纸位于 `dist/assets/stickers/smbu-*.png`，通过本地抠图流程预生成；原照片保留供详情查看。
+当前展示的五条校园记录使用项目作者提供的照片：`dist/assets/campus/candy.jpg`（11 月 22 日科学知识文化节“圣诞树”棉花糖，25 元）、`robots.jpg`（11 月 21 日校史馆机器人）、`cake.jpg`（11 月 20 日十周年蛋糕）、`lunch.png`（11 月 19 日湖滨食堂二楼用餐）、`student.jpg`（11 月 18 日学生代表活动）。对应白边贴纸位于 `dist/assets/stickers/`，通过本地抠图流程预生成；原照片保留供详情查看。
 
 `dist/assets/backgrounds/campus-01.jpg` 至 `campus-09.jpg` 为作者提供的九张校园照片。03、04 为图书馆，06、09 为主楼；磨砂玻璃质感通过网页样式实现。字体文件 `dist/assets/fonts/jiangcheng-yuanti-200w.woff` 转换自作者提供的江城圆体 200W。
 
