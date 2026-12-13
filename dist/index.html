@@ -5,10 +5,11 @@
   <meta name="generator" content="Trae">
   <meta name="theme-color" content="#f6f3e9"><meta name="description" content="拾物日记，把饭菜、饮品、书本和每一件喜欢的小物，收进生活手账。">
   <title>拾物日记 · Little Things</title>
+  <script>history.replaceState(null,"",location.pathname+location.search+"#records");</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/jiangcheng-yuanti-200w.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/opening/back.webp" as="image"><link rel="preload" href="assets/opening/front.webp" as="image">
-  <link rel="stylesheet" href="opening.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="stickers.css"><link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="backgrounds.css"><link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="opening.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="stickers.css"><link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="backgrounds.css?v=custom-campus-1"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="mood.css?v=1"><link rel="stylesheet" href="life.css?v=2"><link rel="stylesheet" href="extras.css?v=goal-items-1"><link rel="stylesheet" href="chat.css?v=1">
 <script>document.documentElement.classList.add('intro-active');window.__openingWatchdog=setTimeout(function(){if(window.finishOpening)window.finishOpening();else{document.documentElement.classList.remove('intro-active');document.getElementById('opening')?.remove()}},6500);</script>
 </head>
 <body>
@@ -36,8 +37,8 @@
 <header class="site-header">
   <a href="#records" class="brand" aria-label="拾物日记首页"><span class="brand-name">拾物日记<small>LITTLE THINGS, BIG FEELINGS.</small></span></a>
   <button class="outline-button header-add" data-action="add"><svg><use href="#i-plus"/></svg> 记录一件小事</button>
-  <div class="campus-branding"><img class="campus-momo" src="assets/momo.png" alt="莫莫熊 · 深圳北理莫斯科大学"><img class="campus-anniversary" src="assets/anniversary.png" alt="深圳北理莫斯科大学十周年，2016–2026"></div>
 </header>
+<nav class="life-entry-links" aria-label="生活小角落"><button data-life-view="meals"><svg><use href="#i-photo"/></svg>三餐手账</button><button data-life-view="companion"><svg><use href="#i-heart"/></svg>手账伙伴</button></nav>
 <main id="main"></main>
 <div class="bottom-wrap"><nav class="bottom-nav" aria-label="主要导航">
  <button data-view="records"><svg><use href="#i-record"/></svg><span>记录</span></button>
@@ -48,5 +49,5 @@
 <div id="overlay" class="overlay" hidden><section id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1"></section></div>
 <div id="toast" class="toast" role="status"></div>
 <input id="import-file" type="file" accept="application/json,.json" hidden>
-<script src="backgrounds.js"></script><script src="catalog.js"></script><script src="app.js"></script><script src="opening.js"></script>
+<script src="backgrounds.js?v=custom-campus-1"></script><script src="catalog.js"></script><script src="app.js?v=everyday-examples-1"></script><script src="opening.js"></script><script src="mood.js?v=1"></script><script src="life.js?v=3"></script><script src="goal-items.js?v=1"></script><script src="extras.js?v=goal-items-1"></script><script src="chat.js?v=1"></script>
 </body></html>

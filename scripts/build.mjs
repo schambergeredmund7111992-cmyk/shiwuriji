@@ -29,5 +29,5 @@ for(const file of ['ort-wasm-simd-threaded.mjs','ort-wasm-simd-threaded.wasm'])
 await copyFile('node_modules/@imgly/background-removal/LICENSE.md','dist/vendor/IMG-LY-LICENSE.txt');
 await writeFile('dist/vendor/ONNX-LICENSE.txt','ONNX Runtime Web: MIT License. https://github.com/microsoft/onnxruntime/blob/main/LICENSE');
 await copyFile('node_modules/@imgly/background-removal/LICENSE.md','LICENSE.md');
-execFileSync('tar',['-czf','dist/source.tar.gz','LICENSE.md','README.md','ASSETS.md','package.json','package-lock.json','scripts','src','dist/app.js','dist/index.html','dist/style.css','dist/stickers.css','dist/typography.css','dist/backgrounds.js','dist/backgrounds.css','dist/catalog.js','dist/catalog.css','dist/opening.js','dist/opening.css'],{stdio:'inherit'});
+execFileSync('tar',['-czf','dist/source.tar.gz','LICENSE.md','README.md','ASSETS.md','package.json','package-lock.json','scripts','src','dist/app.js','dist/index.html','dist/style.css','dist/stickers.css','dist/typography.css','dist/backgrounds.js','dist/backgrounds.css','dist/catalog.js','dist/catalog.css','dist/opening.js','dist/opening.css','dist/mood.js','dist/mood.css','dist/life.js','dist/life.css','dist/assets/companion','dist/extras.js','dist/extras.css','dist/goal-items.js','dist/chat.js','dist/chat.css'],{stdio:'inherit'});
 console.log('Browser cutout bundle and runtime ready.');

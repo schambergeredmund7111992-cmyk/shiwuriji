@@ -1,4 +1,4 @@
-:root{--campus-photo:url('assets/backgrounds/campus-09.jpg');--muted:#74695d;--line:#c3bba775}
+:root{--campus-photo:url('assets/backgrounds/campus-05.jpg');--muted:#74695d;--line:#c3bba775}
 body{background:#e6ecec;isolation:isolate}
 body:before{opacity:.04}
 .glass-definitions{position:absolute;pointer-events:none;overflow:hidden}
@@ -34,6 +34,15 @@ body:before{opacity:.04}
 .background-choice b{font-weight:400;color:var(--gold-dark)}.background-choice small{font-size:9px;margin-left:auto;color:var(--muted)}
 .background-choice i{position:absolute;right:9px;top:9px;display:none;width:22px;height:22px;border-radius:50%;background:var(--gold);color:white;text-align:center;line-height:22px;font-size:13px;font-style:normal}
 .background-choice.selected i{display:block}
+.background-choice[hidden]{display:none}
+.background-upload{padding:18px;border:1px dashed #b28a4875;border-radius:10px;background:#fffdf580;margin-bottom:20px}
+.background-upload h3{font-size:19px;font-weight:500;margin:0 0 9px}
+.background-upload p{font-size:13px;line-height:1.8;margin:0 0 9px;color:var(--muted)}
+.background-upload small{display:block;font-size:11px;line-height:1.8;color:var(--muted)}
+.background-upload-button{position:relative;margin-top:14px;cursor:pointer;white-space:normal}
+.background-upload-button:focus-within{outline:2px solid var(--gold);outline-offset:4px}
+.background-upload #background-upload-status{margin:10px 0 0;color:var(--gold-dark)}
+.background-upload #background-upload-status:empty{display:none}
 .background-picker-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px dashed var(--line);padding-top:17px;margin-top:20px}
 .background-picker-footer p{font-size:12px;color:var(--muted);margin:0}
 @media(max-width:700px){.toolbar{padding:14px 10px}.search-box{width:112px}.background-choices{gap:8px}.background-choice{padding:3px;border-radius:7px}.background-choice img{height:67px}.background-choice>span{gap:3px;font-size:10px;padding:7px 1px 3px}.background-choice small{font-size:8px}.background-choice i{width:18px;height:18px;font-size:11px;line-height:18px;top:6px;right:6px}.background-preview{height:90px}.background-picker-footer{gap:8px}.background-picker-footer p{font-size:10px}.background-picker-footer .solid-button{padding:11px 15px;font-size:13px}.campus-scene{background-position:center;filter:url('#campus-glass') saturate(.85)}.campus-frost{background:linear-gradient(145deg,#fffdf7b3,#f7f6ef9c 55%,#fffdf7b3)}}
