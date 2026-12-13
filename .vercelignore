@@ -1,0 +1,5 @@
+node_modules/
+outputs/
+.git/
+dist/source.tar.gz
+*.log

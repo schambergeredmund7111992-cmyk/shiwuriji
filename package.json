@@ -1,1 +1,21 @@
-{"name":"little-things-journal","version":"2.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs"},"dependencies":{"@imgly/background-removal":"1.7.0","onnxruntime-web":"1.21.0"},"devDependencies":{"esbuild":"0.25.12"}}
+{
+  "name": "little-things-journal",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "build:cutout": "node scripts/build.mjs",
+    "dev": "vite",
+    "start": "vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@imgly/background-removal": "1.7.0",
+    "onnxruntime-web": "1.21.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "vite": "8.4.2"
+  }
+}

@@ -60,28 +60,25 @@ Trae 负责把想法快速变成能跑的页面；留下什么、删掉什么，
 
 物品、心情、三餐与聊天记录保存在浏览器的 localStorage 里，相册与目标使用 IndexedDB。换设备、换浏览器或清理浏览器数据都可能丢失；如果这些记录对你很重要，记得在“我的”里导出备份。
 
-## 本地运行
+## 本地运行与 TRAE 一键部署
 
-```bash
-python -m http.server 4173 --directory dist
-```
-
-打开 <http://localhost:4173> 。`dist/` 是完整的静态产物，可以直接部署，不需要先安装依赖。
-
-如果要改源码：
+项目使用 Vite 提供统一的开发、构建和预览入口，原有页面和经典脚本保持原样。
 
 ```bash
 npm ci
-npm run build
+npm run dev
 ```
 
-## 在 TRAE 中预览与发布
+打开 http://localhost:4173 。发布前验证：
 
-**已通过 TRAE 内置一键部署成功发布。** 从项目开发、预览到最终发布，围绕 TRAE 完成作品迭代。
+```bash
+npm run build
+npm run preview
+```
 
-用 TRAE 打开仓库根目录（这一层包含 `package.json`、`vercel.json` 和 `dist/`），在项目任务中启动本地预览，再通过 TRAE 内置部署入口发布。
+`dist/` 保存原有页面源码与资源，构建输出为 `build/`。普通构建不会重新下载模型、重新抠图或覆盖页面脚本。只有维护抠图库时才需要 `npm run build:cutout`。
 
-项目是 HTML、CSS 与 JavaScript 静态网站，完整页面与资源位于 `dist/`。仓库中的 `vercel.json` 将输出目录设为 `dist/`，使用已有静态文件，无需运行 Python 服务器作为线上服务。
+用 TRAE 打开包含 `package.json` 与 `vite.config.js` 的项目根目录，启动预览后使用 TRAE 内置一键部署。`vercel.json` 已明确设置：框架 `vite`、安装命令 `npm ci`、构建命令 `npm run build`、输出目录 `build`。输出目录无需预先上传，会在构建时生成。
 
 ## 素材、字体与许可
 
