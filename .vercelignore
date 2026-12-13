@@ -1,5 +1,14 @@
 node_modules/
+build/
 outputs/
 .git/
-dist/source.tar.gz
+.vercel/
+.wrangler/
+.screenshots/
+.trae/
 *.log
+*.zip
+*.tar.gz
+dist/assets/
+dist/model/
+dist/vendor/ort-wasm-simd-threaded.wasm

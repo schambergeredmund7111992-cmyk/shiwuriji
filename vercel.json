@@ -3,5 +3,48 @@
   "framework": "vite",
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
-  "outputDirectory": "build"
+  "outputDirectory": "build",
+  "rewrites": [
+    {
+      "source": "/assets/:path*",
+      "destination": "https://raw.githubusercontent.com/schambergeredmund7111992-cmyk/shiwuriji/ac38c044a466b1925761b018548c301291584a79/dist/assets/:path*"
+    },
+    {
+      "source": "/model/:path*",
+      "destination": "https://raw.githubusercontent.com/schambergeredmund7111992-cmyk/shiwuriji/ac38c044a466b1925761b018548c301291584a79/dist/model/:path*"
+    },
+    {
+      "source": "/vendor/ort-wasm-simd-threaded.wasm",
+      "destination": "https://raw.githubusercontent.com/schambergeredmund7111992-cmyk/shiwuriji/ac38c044a466b1925761b018548c301291584a79/dist/vendor/ort-wasm-simd-threaded.wasm"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/vendor/ort-wasm-simd-threaded.wasm",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/wasm"
+        }
+      ]
+    },
+    {
+      "source": "/assets/fonts/jiangcheng-yuanti-200w.woff",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "font/woff"
+        }
+      ]
+    },
+    {
+      "source": "/assets/favicon.svg",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "image/svg+xml"
+        }
+      ]
+    }
+  ]
 }
