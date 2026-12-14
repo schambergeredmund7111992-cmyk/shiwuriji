@@ -4,12 +4,18 @@
 
 一本记录日常小事的网页手账。一杯喜欢的饮料、一顿认真吃的饭、一本读到一半的书，都可以连同照片和当时的心情，收进自己的照片日历里。
 
-[打开手账 →](https://shiwuriji.pages.dev/) ｜ [用 Trae 做出来的](#用-trae-做出来的) ｜ [本地运行](#本地运行)
+[在线体验 →](https://37pjhlvijeellttq5ko.traesite.cn/) ｜ [Bilibili 功能讲解 →](https://b23.tv/PSedHzo) ｜ [用 Trae 做出来的](#用-trae-做出来的) ｜ [本地运行](#本地运行与-trae-一键部署)
 
 ![Made with Trae](https://img.shields.io/badge/Made%20with-Trae-black?style=flat-square)
 ![License](https://img.shields.io/badge/License-AGPL--3.0-b28a48?style=flat-square)
 
 > **用 Trae 制作** · 参加 Trae 限时开发比赛的作品。页面主体由 [Trae](https://www.trae.ai/) 的 Builder 从对话里搭出来，我负责选题、素材，以及一轮轮的取舍。
+
+## 在线体验与演示视频
+
+- **在线体验：** https://37pjhlvijeellttq5ko.traesite.cn/
+- **Bilibili 功能讲解：** https://b23.tv/PSedHzo
+- **发布方式：** 使用 **TRAE CN 中国版「一键部署」功能**发布，体验地址为平台提供的 `.traesite.cn` 站点。
 
 ## 用 Trae 做出来的
 
@@ -78,7 +84,7 @@ npm run preview
 
 `dist/` 保存原有页面源码与资源，构建输出为 `build/`。普通构建不会重新下载模型、重新抠图或覆盖页面脚本。只有维护抠图库时才需要 `npm run build:cutout`。
 
-用 TRAE 打开包含 `package.json` 与 `vite.config.js` 的项目根目录，启动预览后使用 TRAE 内置一键部署。`vercel.json` 已明确设置：框架 `vite`、安装命令 `npm ci`、构建命令 `npm run build`、输出目录 `build`。输出目录无需预先上传，会在构建时生成。
+当前公开体验站点使用 **TRAE CN 中国版「一键部署」功能**发布。发布时在 TRAE CN 中打开实际项目，通过一键部署功能发布，并将访问权限设为「所有人可见」。此发布流程不需要 Vercel 账号授权。仓库保留的 `vercel.json` 属于可选托管配置，不代表当前公开站点的发布方式。
 
 ## 素材、字体与许可
 
@@ -92,7 +98,7 @@ npm run preview
 
 这本手账是从一个很小的念头开始的：每天都有值得留下的小事，但朋友圈太公开，备忘录又太冷。想有一个只属于自己的角落，有纸张、有拍立得，有一点把日常慢慢收好的仪式感。
 
-如果你也刚好有一件想记下来的小事，[打开它](https://shiwuriji.pages.dev/)，从今天开始就好。
+如果你也刚好有一件想记下来的小事，[打开它](https://37pjhlvijeellttq5ko.traesite.cn/)，从今天开始就好。
 
 也谢谢 Trae：想法变成页面的那一段路，是它陪我走完的。
 
@@ -123,8 +129,8 @@ npm run preview
 - 小页通过预设短句和表情回信，页面明确标注“预设回信”；未连接在线 AI、真人或云端聊天。每天发送聊天也计入同一天记录奖励，同日不会重复加分。
 - 表情图片由内置 image_gen 分别生成，以原创小页为角色参照，保留透明 PNG；完整提示词见 `dist/assets/companion/stickers/GENERATION.md`。聊天备份只保存表情编号，不重复打包图片，避免占满浏览器存储。
 
-## 轻量发布资源
+## 仓库中的资源适配配置
 
-为适配TRAE部署上传体积限制，图片、字体、模型与WASM使用仓库固定提交中的公开资源，通过Vercel外部rewrite保留原站资源路径。构建保留页面业务脚本，自动排除大资源与源码归档；开发和生产预览使用相同路径的Vite代理。原始素材仍在完整源码中，用户照片和聊天不会上传到资源服务。加载自带素材需要联网。
+仓库保留了此前用于轻量托管的资源加载与可选 Vercel 转发配置。它们属于本仓库这一版的工程实现；当前公开站点的发布渠道是上文注明的 **TRAE CN 中国版一键部署**，不能把可选托管配置当作该站点的部署要求。
 
-轻量工程与构建已验证，浏览器实测表情发送和上传照片抠图成功；正式Vercel转发在TRAE发布后验证。
+用户照片、记录与聊天保存在浏览器本机。使用本仓库版本进行二次部署时，请根据目标平台检查资源路径与加载配置。
